@@ -1,1 +1,2 @@
 # Number Guessing Game
+Generates random number 1-1000
