@@ -1,0 +1,4 @@
+.freeCodeCamp/** linguist-vendored
+.vscode/** linguist-vendored
+*.sql linguist-detectable=true linguist-language=SQL
+*.sh linguist-detectable=true
